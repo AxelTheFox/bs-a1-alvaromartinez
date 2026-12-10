@@ -1,0 +1,28 @@
+<section id="horarios" class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="display-5 fw-bold">Nuestros horarios</h2>
+            <p class="text-muted">Organiza tus entrenamientos y ven a disfrutar de PowerSport.</p>
+        </div>
+        <div class="table-responsive">
+            <table class="table table-bordered table-hover text-center shadow-sm bg-white">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Día</th>
+                        <th>Apertura</th>
+                        <th>Cierre</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @for (dia of dias; track dia.dia) {
+                        <tr>
+                            <td class="fw-semibold">{{ dia.dia }}</td>
+                            <td>{{ dia.apertura }}</td>
+                            <td>{{ dia.cierre }}</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
