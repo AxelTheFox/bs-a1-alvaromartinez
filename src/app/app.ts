@@ -5,9 +5,10 @@ import { Hero } from './components/hero/hero';
 import { Actividades } from './components/actividades/actividades';
 import { Horarios } from './components/horarios/horarios';
 import { Monitores } from './components/monitores/monitores';
+import { Footer } from './components/footer/footer';
 
 @Component({
-  imports: [RouterOutlet, Navbar, Hero, Actividades, Horarios, Monitores],
+  imports: [RouterOutlet, Navbar, Hero, Actividades, Horarios, Monitores, Footer],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
