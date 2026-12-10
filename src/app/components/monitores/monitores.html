@@ -1,0 +1,21 @@
+<section id="monitores" class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="display-5 fw-bold">Nuestro equipo</h2>
+            <p class="text-muted">Profesionales que te ayudarán a conseguir tus objetivos.</p>
+        </div>
+        <div class="row g-4">
+            @for (monitor of monitores; track monitor.nombre) {
+                <div class="col-md-6 col-lg-4">
+                    <div class="card monitor-card h-100 border-0 shadow-sm text-center">
+                        <img [src]="monitor.imagen" [alt]="monitor.nombre" class="card-img-top monitor-img">
+                        <div class="card-body">
+                            <h3 class="h4 fw-bold">{{ monitor.nombre }}</h3>
+                            <p class="text-primary mb-0">{{ monitor.especialidad }}</p>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
