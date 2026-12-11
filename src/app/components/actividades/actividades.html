@@ -7,14 +7,7 @@
         <div class="row g-4">
             @for (actividad of actividades; track actividad.nombre) {
                 <div class="col-md-6 col-lg-4">
-                    <div class="card h-100 shadow-sm border-0">
-                        <img [src]="actividad.imagen" class="card-img-top" [alt]="actividad.nombre">
-                        <div class="card-body">
-                            <span class="badge bg-primary mb-2">{{ actividad.etiqueta }}</span>
-                            <h3 class="card-title h4 fw-bold">{{ actividad.nombre }}</h3>
-                            <p class="card-text text-muted">{{ actividad.descripcion }}</p>
-                        </div>
-                    </div>
+                    <app-tarjeta-actividad [actividad]="actividad"></app-tarjeta-actividad>
                 </div>
             }
         </div>

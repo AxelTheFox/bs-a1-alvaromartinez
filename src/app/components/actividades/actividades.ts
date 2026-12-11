@@ -1,11 +1,13 @@
 import { Component } from '@angular/core';
+import { TarjetaActividad } from '../tarjeta-actividad/tarjeta-actividad';
 
 @Component({
   selector: 'app-actividades',
-  imports: [],
+  imports: [TarjetaActividad],
   templateUrl: './actividades.html',
   styleUrl: './actividades.css',
 })
+
 export class Actividades {
   actividades = [
     {
