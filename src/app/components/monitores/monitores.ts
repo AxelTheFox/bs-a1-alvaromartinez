@@ -16,12 +16,12 @@ export class Monitores {
     {
       nombre: 'Laura García',
       especialidad: 'Instructora de natación',
-      imagen: '/images/laura.webp'
+      imagen: '/images/laura.jpeg'
     },
     {
       nombre: 'David López',
       especialidad: 'Entrenador de pádel',
-      imagen: '/images/david.webp'
+      imagen: '/images/david.jpeg'
     }
   ];
 }
