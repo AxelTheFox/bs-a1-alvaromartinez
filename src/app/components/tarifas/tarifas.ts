@@ -10,8 +10,3 @@ import { CurrencyPipe } from '@angular/common';
 export class Tarifas {
   tarifas = [{ nombre: 'Mensual', precio: 35 }, { nombre: 'Trimestral', precio: 90 }, { nombre: 'Anual', precio: 235 }];
 }
-
-
-
-
-
