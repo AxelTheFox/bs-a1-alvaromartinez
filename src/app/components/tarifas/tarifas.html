@@ -1,0 +1,21 @@
+<section id="tarifas" class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="display-5 fw-bold">Nuestras tarifas</h2>
+            <p class="text-muted">Elige el plan que mejor se adapte a ti.</p>
+        </div>
+        <div class="row g-4">
+            @for (tarifa of tarifas; track tarifa.nombre) {
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0 text-center">
+                        <div class="card-body p-4">
+                            <h3 class="h4 fw-bold">{{ tarifa.nombre }}</h3>
+                            <p class="display-5 fw-bold text-primary my-4">{{ tarifa.precio | currency:'EUR':'symbol':'1.2-2':'es-ES' }}</p>
+                            <p class="text-muted">Cuota del plan {{ tarifa.nombre.toLowerCase() }}</p>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
