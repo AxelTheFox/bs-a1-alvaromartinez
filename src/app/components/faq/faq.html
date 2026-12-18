@@ -1,0 +1,23 @@
+<section id="faq" class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="display-5 fw-bold">Preguntas frecuentes</h2>
+            <p class="text-muted">Resolvemos tus dudas sobre PowerSport.</p>
+        </div>
+        <div class="accordion" id="faqAccordion">
+            @for (pregunta of preguntas; track pregunta.pregunta; let i = $index) {
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" [class.collapsed]="i !== 0"
+                        type="button" data-bs-toggle="collapse" [attr.data-bs-target]="'#pregunta' + i"
+                        [attr.aria-expanded]="i === 0" [attr.aria-controls]="'pregunta' + i">{{ pregunta.pregunta }}</button>
+                    </h2>
+                    <div [id]="'pregunta' + i"class="accordion-collapse collapse" [class.show]="i === 0"
+                    data-bs-parent="#faqAccordion">
+                        <div class="accordion-body bg-white text-secondary ps-4 py-4">{{ pregunta.respuesta }}</div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
